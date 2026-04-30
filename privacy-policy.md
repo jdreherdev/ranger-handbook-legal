@@ -1,8 +1,8 @@
-# Privacy Policy — Ranger Handbook
+# Privacy Policy — RLTW Apps
 
 **Last updated: April 29, 2026**
 
-Ranger Handbook ("the app") does not collect, store, or share any personal data.
+RLTW Apps ("the app") does not collect, store, or share any personal data.
 
 - The app works entirely offline
 - No account or login is required
